@@ -1,0 +1,10 @@
+# Classes compiladas (geradas pelo IntelliJ)
+out/
+
+# Configurações pessoais do IntelliJ
+.idea/workspace.xml
+.idea/shelf/
+
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
